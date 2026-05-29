@@ -3,6 +3,7 @@ import { ImageBackground, Pressable, Text, TextInput, View, StyleSheet } from 'r
 
 export default function App() {
   return (
+    
     <View style={{ flex: 1 }}>
         <ImageBackground 
           source={require('../assets/images/background.png')} 
@@ -16,9 +17,10 @@ export default function App() {
       alignItems: 'center',
       paddingBottom: 50,
       gap: 15
-    }}>
 
-    <TextInput style={styles.textInput} placeholder='Email address' />
+    }}>
+<img src={require('../assets/images/image.png')} style={{width: 180, height: 50, top: 60, left: 20, position: 'absolute'}}/>
+<TextInput style={styles.textInput} placeholder='Email address' />
 <TextInput style={styles.textInput} placeholder='Password'/>
 <TextInput style={styles.textInput} placeholder='Confirm password'/>
 
